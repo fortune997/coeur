@@ -1,0 +1,41 @@
+*{
+    padding: 0;
+    margin: 0;  
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: white; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.heart {
+    border-collapse: collapse;
+    display: flex;
+    align-items: center;
+}
+
+
+.heart td {
+    width: 36px;  
+    height: 36px;  
+}
+
+
+.heart .black {
+    background-color: #000000;
+}
+
+
+.heart .red {
+    background-color: #e10600; 
+}
+
+.heart .white {
+    background-color: #ffffff;
+
+}
+
